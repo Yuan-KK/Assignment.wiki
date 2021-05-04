@@ -55,5 +55,5 @@ The Bray–Curtis dissimilarity is a statistic used to quantify the compositiona
 **Usage:**
 ```
 python BC.py -k <int> -i "read1.fasta read2.fasta ..." [-o output.png]
-``
+```
 ### [MinHash](https://github.com/Yuan-KK/Assignment/wiki/MinHash)
