@@ -1,4 +1,4 @@
-This is a toolkit that can be used to
+This is a *k*-mer counter toolkit that can be used to analyze and compare k-mers produced from genomes. It includes these functions as follows:
 # Length
 [`Length.py`](https://github.com/Yuan-KK/Assignment/blob/main/LENGTH.py) is a program to count how many DNA bases in a `.fasta` file.
 # 
@@ -8,4 +8,4 @@ This is a toolkit that can be used to
 ### *K* = 2
 ### *K* = 3
 # [MinHash](https://github.com/Yuan-KK/Assignment/wiki/MinHash)
-The frequency of a set of *k-mers* in a species' genome, in a genomic region, or in a class of sequences can be used as a "signature" of the underlying sequence. Comparing these frequencies are computationally easier than sequence alignment, and is an important method in alignment-free sequence analysis.
+The frequency of a set of *k-mers* in a species' genome, in a genomic region, or in a class of sequences can be used as a "signature" of the underlying sequence. Comparing these frequencies are computationally easier than sequence alignment, and is an important method in alignment-free sequence analysis.thespecies the species 
