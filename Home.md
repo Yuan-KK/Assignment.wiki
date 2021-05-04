@@ -32,18 +32,18 @@ The `output.fasta` shows all the possible results of translating DNA chains into
 [`kmers_counter.py`](https://github.com/Yuan-KK/Assignment/blob/main/kmers_counter.py) is the program to count *k*-mers' species and frequency. 
 
 **Usage:**
-```
+```sh
 python kmers_counter.py -k <int> -i read.fasta [-o output.csv]
 ```
 The `output.csv` includes three columns, which means *k*-mer, frequency, and percentage.
 ### *K* = 2
 > count the occurrences of all di-nucleotides in each of the file.
-```
+```sh
 python kmers_counter.py -k 2 -i ~/python/test/EcoliK12.fasta -o DINULC.csv
 ```
 ### *K* = 3
 > count the occurrences of all tri-nucleotides in each of the file.
-```
+```sh
 python kmers_counter.py -k 3 -i ~/python/test/EcoliK12.fasta -o TRINULC.csv
 ```
 # Compare genome similarity.
@@ -55,7 +55,7 @@ The Bray–Curtis dissimilarity is a statistic used to quantify the compositiona
 [`BC.py`](https://github.com/Yuan-KK/Assignment/blob/main/BC.py) is the program to calculate the compositional dissimilarity between pairs of site.
 
 **Usage:**
-```
+```sh
 python BC.py -k <int> -i "read1.fasta read2.fasta ..." [-o output.png]
 ```
 ### [MinHash](https://github.com/Yuan-KK/Assignment/wiki/MinHash)
