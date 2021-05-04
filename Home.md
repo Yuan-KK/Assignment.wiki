@@ -67,6 +67,7 @@ TA,212024,4.567857428315916
 $ python kmers_counter.py -k 3 -i ~/python/test/EcoliK12.fasta -o TRINULC.csv
 ```
 # Compare genome similarity.
+In this part, I use two different standards to quantify the similarity between two genomes.
 ### Bray–Curtis dissimilarity
 The Bray–Curtis dissimilarity is a statistic used to quantify the compositional dissimilarity between two different sites, based on counts at each site. The index of dissimilarity is:
 
