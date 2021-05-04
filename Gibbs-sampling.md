@@ -1,1 +1,1 @@
-# Gibbs sampling
+> Gibbs sampling
