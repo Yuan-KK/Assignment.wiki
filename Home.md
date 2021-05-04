@@ -1,6 +1,6 @@
 This is a *k*-mer counter toolkit that can be used to analyze and compare k-mers produced from genomes. It includes these functions as follows:
 # Count the base number.
-[`Length.py`](https://github.com/Yuan-KK/Assignment/blob/main/LENGTH.py) is a program to count how many DNA bases in a `.fasta` file.
+[`Length.py`](https://github.com/Yuan-KK/Assignment/blob/main/LENGTH.py) is the program to count how many DNA bases in a `.fasta` file.
 
 **Usage:**
 ```sh
@@ -12,14 +12,14 @@ $ python LENGTH.py -i ~/python/test/EcoliK12.fasta
 4641652
 ```
 # Get the complementary strand.
-`COMPLEMENT.py` is a program to output the complementary strand of the DNA sequence.
+`COMPLEMENT.py` is the program to output the complementary strand of the DNA sequence.
 
 **Usage:**
 ```sh
 python COMPLEMENT.py -i read.fasta [-o output.txt]
 ```
 # Translate the DNA sequence.
-`TRANSLATE.py` is a program to translate a DNA sequence to a protein sequence using the standard codon table.
+`TRANSLATE.py` is the program to translate a DNA sequence to a protein sequence using the standard codon table.
 
 **Usage:**
 ```sh
@@ -51,7 +51,7 @@ The Bray–Curtis dissimilarity is a statistic used to quantify the compositiona
 
 ![Bray–Curtis dissimilarity](https://gitee.com/yuan-keke/runoob-test/raw/master/20210504185804.jpeg)
 
-[`BC.py`](https://github.com/Yuan-KK/Assignment/blob/main/BC.py) is a program to calculate the compositional dissimilarity between pairs of site.
+[`BC.py`](https://github.com/Yuan-KK/Assignment/blob/main/BC.py) is the program to calculate the compositional dissimilarity between pairs of site.
 
 **Usage:**
 ```
