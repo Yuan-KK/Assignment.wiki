@@ -37,7 +37,7 @@ python kmers_counter.py -k <int> -i read.fasta [-o output.csv]
 ```
 The `output.csv` includes three columns, which means *k*-mer, frequency, and percentage.
 ### *K* = 2
-> count the occurrences of all di-nucleotides in each of the file.
+> Count the occurrences of all di-nucleotides.
 ```sh
 $ python kmers_counter.py -k 2 -i ~/python/test/EcoliK12.fasta -o DINULC.csv
 ```
@@ -62,7 +62,7 @@ CT,236149,5.087607836091081
 TA,212024,4.567857428315916
 ```
 ### *K* = 3
-> count the occurrences of all tri-nucleotides in each of the file.
+> Count the occurrences of all tri-nucleotides.
 ```sh
 $ python kmers_counter.py -k 3 -i ~/python/test/EcoliK12.fasta -o TRINULC.csv
 ```
