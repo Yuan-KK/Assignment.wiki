@@ -49,5 +49,6 @@ python kmers_counter.py -k 3 -i read.fasta -o TRINULC.csv
 ### Bray–Curtis dissimilarity
 The Bray–Curtis dissimilarity is a statistic used to quantify the compositional dissimilarity between two different sites, based on counts at each site. The index of dissimilarity is:
 ![Bray–Curtis dissimilarity](https://gitee.com/yuan-keke/runoob-test/raw/master/20210504185804.jpeg)
-[`kmers_counter.py`](https://github.com/Yuan-KK/Assignment/blob/main/kmers_counter.py)
+
+[`BC.py`](https://github.com/Yuan-KK/Assignment/blob/main/BC.py) is a program to calculate the compositional dissimilarity between pairs of site.
 ### [MinHash](https://github.com/Yuan-KK/Assignment/wiki/MinHash)
