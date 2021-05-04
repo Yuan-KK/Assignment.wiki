@@ -12,7 +12,17 @@ $ python LENGTH.py -i ~/python/test/EcoliK12.fasta
 4641652
 ```
 # Get the complementary strand.
-“COMPLEMENT” to output the complementary strand of the DNA sequence
+`COMPLEMENT.py` is a program to output the complementary strand of the DNA sequence.
+**Usage:**
+```sh
+python COMPLEMENT.py -i read.fasta -o output.txt
+```
+# Translate the DNA sequence.
+`TRANSLATE.py` is a program to translate a nucleotide (DNA/RNA) sequence to a protein sequence using the standard codon table.
+**Usage:**
+```sh
+python TRANSLATE.py -i read.fasta -o output.csv
+```
 # *K*-mer counter
 *K*-mers are substrings of length *k* contained within a biological sequence. *K*-mers analysis is ubiquitous in biological sequence analysis and is among the first steps of processing pipelines for a wide spectrum of applications, including de novo assembly, error correction, repeat detection, genome comparison, digital normalization, RNA-seq quantification, metagenomic reads classification and binning, fast search-by-sequence over large high-throughput sequencing repositories.
 [`kmers_counter.py`](https://github.com/Yuan-KK/Assignment/blob/main/kmers_counter.py)
