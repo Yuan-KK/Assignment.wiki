@@ -29,21 +29,22 @@ The `output.fasta` shows all the possible results of translating DNA chains into
 # *K*-mer counter
 *K*-mers are substrings of length *k* contained within a biological sequence. *K*-mers analysis is ubiquitous in biological sequence analysis and is among the first steps of processing pipelines for a wide spectrum of applications, including de novo assembly, error correction, repeat detection, genome comparison, digital normalization, RNA-seq quantification, metagenomic reads classification and binning, fast search-by-sequence over large high-throughput sequencing repositories.
 
-[`kmers_counter.py`](https://github.com/Yuan-KK/Assignment/blob/main/kmers_counter.py)
+[`kmers_counter.py`](https://github.com/Yuan-KK/Assignment/blob/main/kmers_counter.py) is the program to count *k*-mers' species and frequency. 
 
 **Usage:**
 ```
 python kmers_counter.py -k <int> -i read.fasta [-o output.csv]
 ```
+The `output.csv` includes three columns, which means *k*-mer, frequency, and percentage.
 ### *K* = 2
 > count the occurrences of all di-nucleotides in each of the file.
 ```
-python kmers_counter.py -k 2 -i read.fasta -o DINULC.csv
+python kmers_counter.py -k 2 -i ~/python/test/EcoliK12.fasta -o DINULC.csv
 ```
 ### *K* = 3
 > count the occurrences of all tri-nucleotides in each of the file.
 ```
-python kmers_counter.py -k 3 -i read.fasta -o TRINULC.csv
+python kmers_counter.py -k 3 -i ~/python/test/EcoliK12.fasta -o TRINULC.csv
 ```
 # Compare genome similarity.
 ### Bray–Curtis dissimilarity
