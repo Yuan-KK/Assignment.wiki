@@ -13,12 +13,14 @@ $ python LENGTH.py -i ~/python/test/EcoliK12.fasta
 ```
 # Get the complementary strand.
 `COMPLEMENT.py` is a program to output the complementary strand of the DNA sequence.
+
 **Usage:**
 ```sh
 python COMPLEMENT.py -i read.fasta -o output.txt
 ```
 # Translate the DNA sequence.
 `TRANSLATE.py` is a program to translate a nucleotide (DNA/RNA) sequence to a protein sequence using the standard codon table.
+
 **Usage:**
 ```sh
 python TRANSLATE.py -i read.fasta -o output.csv
