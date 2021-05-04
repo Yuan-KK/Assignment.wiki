@@ -1,8 +1,4 @@
 *K*-mers are substrings of length *k* contained within a biological sequence. *K*-mers analysis is ubiquitous in biological sequence analysis and is among the first steps of processing pipelines for a wide spectrum of applications, including de novo assembly, error correction, repeat detection, genome comparison, digital normalization, RNA-seq quantification, metagenomic reads classification and binning, fast search-by-sequence over large high-throughput sequencing repositories.
-# Download
-```shell
-$ git clone https://github.com/Yuan-KK/Assignment.git
-```
 # Length
 [`Length.py`](https://github.com/Yuan-KK/Assignment/blob/main/LENGTH.py) is a program to count how many DNA bases in a `.fasta` file.
 # 
