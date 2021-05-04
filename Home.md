@@ -48,7 +48,12 @@ python kmers_counter.py -k 3 -i read.fasta -o TRINULC.csv
 # Compare genome similarity.
 ### Bray–Curtis dissimilarity
 The Bray–Curtis dissimilarity is a statistic used to quantify the compositional dissimilarity between two different sites, based on counts at each site. The index of dissimilarity is:
+
 ![Bray–Curtis dissimilarity](https://gitee.com/yuan-keke/runoob-test/raw/master/20210504185804.jpeg)
 
 [`BC.py`](https://github.com/Yuan-KK/Assignment/blob/main/BC.py) is a program to calculate the compositional dissimilarity between pairs of site.
+**Usage:**
+```
+python BC.py -k <int> -i "read1.fasta read2.fasta ..." [-o output.png]
+``
 ### [MinHash](https://github.com/Yuan-KK/Assignment/wiki/MinHash)
