@@ -45,4 +45,5 @@ python kmers_counter.py -k 2 -i read.fasta -o DINULC.csv
 ```
 python kmers_counter.py -k 3 -i read.fasta -o TRINULC.csv
 ```
-# [MinHash](https://github.com/Yuan-KK/Assignment/wiki/MinHash)
+# Compare genome similarity.
+### [MinHash](https://github.com/Yuan-KK/Assignment/wiki/MinHash)
