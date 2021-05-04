@@ -52,6 +52,7 @@ The Bray–Curtis dissimilarity is a statistic used to quantify the compositiona
 ![Bray–Curtis dissimilarity](https://gitee.com/yuan-keke/runoob-test/raw/master/20210504185804.jpeg)
 
 [`BC.py`](https://github.com/Yuan-KK/Assignment/blob/main/BC.py) is a program to calculate the compositional dissimilarity between pairs of site.
+
 **Usage:**
 ```
 python BC.py -k <int> -i "read1.fasta read2.fasta ..." [-o output.png]
