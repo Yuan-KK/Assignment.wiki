@@ -1,1 +1,6 @@
-Welcome to the Assignment wiki!
+This toolkit 
+# Download
+```shell
+$ git clone 
+```
+# K-mer counter
