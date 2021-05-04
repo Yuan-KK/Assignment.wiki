@@ -30,6 +30,19 @@ The `output.fasta` shows all the possible results of translating DNA chains into
 *K*-mers are substrings of length *k* contained within a biological sequence. *K*-mers analysis is ubiquitous in biological sequence analysis and is among the first steps of processing pipelines for a wide spectrum of applications, including de novo assembly, error correction, repeat detection, genome comparison, digital normalization, RNA-seq quantification, metagenomic reads classification and binning, fast search-by-sequence over large high-throughput sequencing repositories.
 
 [`kmers_counter.py`](https://github.com/Yuan-KK/Assignment/blob/main/kmers_counter.py)
+
+**Usage:**
+```
+python kmers_counter.py -k <int> -i read.fasta [-o output.csv]
+```
 ### *K* = 2
+> count the occurrences of all di-nucleotides in each of the file.
+```
+python kmers_counter.py -k 2 -i read.fasta -o DINULC.csv
+```
 ### *K* = 3
+> count the occurrences of all tri-nucleotides in each of the file.
+```
+python kmers_counter.py -k 3 -i read.fasta -o TRINULC.csv
+```
 # [MinHash](https://github.com/Yuan-KK/Assignment/wiki/MinHash)
