@@ -19,7 +19,7 @@ $ python LENGTH.py -i ~/python/test/EcoliK12.fasta
 python COMPLEMENT.py -i read.fasta -o output.txt
 ```
 # Translate the DNA sequence.
-`TRANSLATE.py` is a program to translate a nucleotide (DNA/RNA) sequence to a protein sequence using the standard codon table.
+`TRANSLATE.py` is a program to translate a DNA sequence to a protein sequence using the standard codon table.
 
 **Usage:**
 ```sh
