@@ -39,12 +39,32 @@ The `output.csv` includes three columns, which means *k*-mer, frequency, and per
 ### *K* = 2
 > count the occurrences of all di-nucleotides in each of the file.
 ```sh
-python kmers_counter.py -k 2 -i ~/python/test/EcoliK12.fasta -o DINULC.csv
+$ python kmers_counter.py -k 2 -i ~/python/test/EcoliK12.fasta -o DINULC.csv
+```
+```sh
+$ cat DINULC.csv
+k-num,Fre,%
+GC,384102,8.275115901647927
+CG,346793,7.471328628541871
+TT,339584,7.316017511872391
+AA,338006,7.282020987790766
+CA,325327,7.008863871928329
+TG,322379,6.94535198790258
+AT,309950,6.677580886628487
+CC,271821,5.856127485672662
+GG,270252,5.822324858116218
+TC,267395,5.760773483400626
+GA,267384,5.760536498758739
+AC,256773,5.5319324955710805
+GT,255699,5.508794176899555
+AG,238013,5.127765960861771
+CT,236149,5.087607836091081
+TA,212024,4.567857428315916
 ```
 ### *K* = 3
 > count the occurrences of all tri-nucleotides in each of the file.
 ```sh
-python kmers_counter.py -k 3 -i ~/python/test/EcoliK12.fasta -o TRINULC.csv
+$ python kmers_counter.py -k 3 -i ~/python/test/EcoliK12.fasta -o TRINULC.csv
 ```
 # Compare genome similarity.
 ### Bray–Curtis dissimilarity
